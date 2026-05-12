@@ -63,7 +63,7 @@ Maintainers do **not**:
 
 - Adjudicate whether a specific organization is "really environmental" or "really educational." Labels describe *categories of work*, not endorsements of specific organizations.
 - Maintain or curate a list of approved organizations, approved wallet addresses, or approved domains. This repository contains *labels*, not *recipients*.
-- Verify `.well-known/sophis-wallet.json` files. Verification is the consumer's responsibility (see `docs/WALLET_VERIFICATION.md` in the main Sophis repository).
+- Verify `.well-known/sophis-wallet.json` files. Verification is the consumer's responsibility (see `SIPS/SIP-6-WALLET-VERIFICATION.md` in the main Sophis repository).
 - Operate dashboards, indexers, or wallet software. Tools that consume the vocabulary are operated by their own teams under their own governance.
 - Represent or speak for the Sophis core team or the Sophis Project.
 

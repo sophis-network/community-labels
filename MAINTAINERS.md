@@ -49,7 +49,7 @@ If **all** maintainers become inactive simultaneously, the repository falls back
 
 - Adjudicate whether a specific organization is "really" in a given category. Labels describe categories of work, not endorsements.
 - Maintain or curate any list of organizations, wallet addresses, or domains.
-- Verify `.well-known/sophis-wallet.json` files. That is the consumer's responsibility, governed by the v1 specification in `docs/WALLET_VERIFICATION.md` of the main Sophis repository.
+- Verify `.well-known/sophis-wallet.json` files. That is the consumer's responsibility, governed by the v1 specification in `SIPS/SIP-6-WALLET-VERIFICATION.md` of the main Sophis repository.
 - Speak for the Sophis core team or the Sophis Project.
 - Solicit donations to any address.
 - Operate dashboards, indexers, or wallet software that consumes the vocabulary. Those are separate efforts under separate governance.

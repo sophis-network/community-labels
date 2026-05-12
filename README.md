@@ -1,6 +1,6 @@
 # Sophis Community Labels
 
-A community-maintained recommended vocabulary of category labels for the `categories` field of Sophis self-attestation files (`.well-known/sophis-wallet.json`, see [`docs/WALLET_VERIFICATION.md`](https://github.com/sophis-network/Sophis/blob/main/docs/WALLET_VERIFICATION.md) in the main Sophis repository).
+A community-maintained recommended vocabulary of category labels for the `categories` field of Sophis self-attestation files (`.well-known/sophis-wallet.json`, see [`SIPS/SIP-6-WALLET-VERIFICATION.md`](https://github.com/sophis-network/Sophis/blob/main/SIPS/SIP-6-WALLET-VERIFICATION.md) in the main Sophis repository).
 
 This repository is **community-operated.** It is not maintained by, hosted by, or endorsed by the Sophis core team. Following the vocabulary is opt-in for publishers and opt-in for verifiers. A label being on or off this list carries no protocol-level meaning and does not constitute endorsement of any address that uses it.
 
@@ -8,7 +8,7 @@ This repository is **community-operated.** It is not maintained by, hosted by, o
 
 ## What this is
 
-When an organization publishes a `.well-known/sophis-wallet.json` file declaring one or more Sophis wallet addresses (per the format defined in `docs/WALLET_VERIFICATION.md` of the main repository), the file may include a `categories` field on each address — a free-form array of tags that describes the kind of work that address funds.
+When an organization publishes a `.well-known/sophis-wallet.json` file declaring one or more Sophis wallet addresses (per the format defined in `SIPS/SIP-6-WALLET-VERIFICATION.md` of the main repository), the file may include a `categories` field on each address — a free-form array of tags that describes the kind of work that address funds.
 
 The Sophis protocol does not validate or curate the contents of that field. The core team does not adjudicate which labels are "valid." But if every organization invents its own labels, the result is `"environmental"` vs `"Environmental"` vs `"env"` vs `"ecology"` vs `"ambiental"` — different strings that mean roughly the same thing, making it harder for dashboards, wallets, and donors to filter or aggregate consistently.
 
@@ -67,7 +67,7 @@ The bar is intentionally conservative: a new label should describe a *category o
 ## Relation to other Sophis community resources
 
 - [`green-miner-pledge`](https://github.com/sophis-network/green-miner-pledge) — independent repository where miners voluntarily declare they use the `--donate-to` flag for a stated cause. Uses the vocabulary defined here for its category column.
-- `docs/WALLET_VERIFICATION.md` in the main Sophis repository — the v1 specification for the `.well-known/sophis-wallet.json` self-attestation format. This labels repository is referenced from §3.2 of that spec.
+- `SIPS/SIP-6-WALLET-VERIFICATION.md` in the main Sophis repository — the v1 specification for the `.well-known/sophis-wallet.json` self-attestation format. This labels repository is referenced from §3.2 of that spec.
 
 ## License
 
